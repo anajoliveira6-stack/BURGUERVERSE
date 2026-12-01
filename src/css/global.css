@@ -86,8 +86,7 @@ font-weight: 600;
 border: none;
 /* Muda a setinha do mouse para maozinha */
 cursor: pointer;
-transition: background-color: var(--transition-fast), transform var(--transition-fast);
-
+transition: background-color var(--transition-fast), transform var(--transition-fast);
 }
 
 .btn:hover{
